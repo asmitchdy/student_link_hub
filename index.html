@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus-First Link Hub</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(to bottom, yellow, orange, red);
+      display: flex;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 600px;
+      background: #ecff6f;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* SECTION STYLES */
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section h2 {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    /* LINK STYLES */
+    .links a {
+      display: block;
+      padding: 12px;
+      margin-bottom: 10px;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .links a:hover {
+      transform: translateX(-2px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    /* FOCUS LINKS */
+    .focus a {
+      background: #2d6cdf;
+      color: white;
+    }
+
+    /* NORMAL LINKS */
+    .normal a {
+      background: #e284ea;
+      color: #450231;
+    }
+
+    /* DISTRACTION LINKS */
+    .distraction a {
+      background: #e9ecef;
+      color: #726d6d;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Student Link Hub</h1>
+    <br>
+
+    <!-- FOCUS LINKS -->
+    <div class="focus">
+      <h2>📚 Focus Links</h2>
+      <div class="links">
+        <a href="https://drive.google.com/drive/folders/1o-AHhesEY5kWbrS5cern7bGzfQ6gyRCU">Study Dashboard</a>
+        <a href="https://classroom.google.com/">Daily Tasks</a>
+        <a href="https://leetcode.com/">Coding practice</a>
+      </div>
+    </div>
+
+    <!-- NORMAL LINKS -->
+    <div class="normal">
+      <h2>🔥 Normal Links</h2>
+      <div class="links">
+        <a href="https://drive.google.com/drive/u/0/">Google Drive</a>
+        <a href="https://www.desmos.com/scientific">Calculator</a>
+        <a href="https://notebooklm.google.com/">Notebook</a>
+      </div>
+    </div>
+
+    <!-- DISTRACTION LINKS -->
+    <div class="distraction">
+      <h2>📎 Distraction Links</h2>
+      <div class="links">
+        <a href="https://www.instagram.com/"> Instagram</a>
+        <a href="https://www.poki.com/"> Games</a>
+        <a href="https://web.whatsapp.com/"> Whatsapp</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
